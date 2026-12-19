@@ -8,9 +8,9 @@ usework 桌面应用的安装包与更新说明。本仓库用于公开分发，
 
 | 平台 | 版本 | 安装包 |
 | --- | --- | --- |
-| macOS · Apple Silicon（M 系列） | 0.1.53 | [下载 DMG](https://github.com/yangbo5207/usework-releases/releases/download/v0.1.53/usework-0.1.53-macos-arm64.dmg) |
-| macOS · Intel（macOS 13.0 及以上） | 0.1.53 | [下载 DMG](https://github.com/yangbo5207/usework-releases/releases/download/v0.1.53/usework-0.1.53-macos-x64.dmg) |
-| Windows 10 / 11 · x64 | 0.1.53 | [下载安装器](https://github.com/yangbo5207/usework-releases/releases/download/v0.1.53/usework-0.1.53-windows-x64-setup.exe) |
+| macOS · Apple Silicon（M 系列） | 0.1.54 | [下载 DMG](https://github.com/yangbo5207/usework-releases/releases/download/v0.1.54/usework-0.1.54-macos-arm64.dmg) |
+| macOS · Intel（macOS 13.0 及以上） | 0.1.54 | [下载 DMG](https://github.com/yangbo5207/usework-releases/releases/download/v0.1.54/usework-0.1.54-macos-x64.dmg) |
+| Windows 10 / 11 · x64 | 0.1.54 | [下载安装器](https://github.com/yangbo5207/usework-releases/releases/download/v0.1.54/usework-0.1.54-windows-x64-setup.exe) |
 
 [安装包校验值](https://github.com/yangbo5207/usework-releases/releases/latest/download/SHA256SUMS) · [自动更新清单 latest.json](https://github.com/yangbo5207/usework-releases/releases/latest/download/latest.json)。安装包直接从 Releases 下载。
 
